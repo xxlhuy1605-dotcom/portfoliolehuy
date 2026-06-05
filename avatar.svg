@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e9d6c2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f2e7d5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="280" height="280" fill="url(#bgGradient)"/>
+  
+  <!-- Circle background for avatar -->
+  <circle cx="140" cy="100" r="50" fill="#cea2745a"/>
+  
+  <!-- Head -->
+  <circle cx="140" cy="85" r="35" fill="#cea274"/>
+  
+  <!-- Body -->
+  <ellipse cx="140" cy="160" rx="45" ry="55" fill="#cea274"/>
+  
+  <!-- Text -->
+  <text x="140" y="250" font-size="16" text-anchor="middle" fill="#5f4a38" font-family="Inter, sans-serif">
+    Thêm ảnh của bạn tại đây
+  </text>
+</svg>

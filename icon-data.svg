@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="dataGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#cea274;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#a0754a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="transparent"/>
+  
+  <g transform="translate(120, 120)">
+    <!-- Table/Data grid -->
+    <rect x="-40" y="-30" width="80" height="60" fill="none" stroke="#cea274" stroke-width="2" rx="4"/>
+    
+    <!-- Header -->
+    <line x1="-40" y1="-15" x2="40" y2="-15" stroke="#a0754a" stroke-width="2"/>
+    
+    <!-- Rows -->
+    <line x1="-40" y1="0" x2="40" y2="0" stroke="#8f704f" stroke-width="1"/>
+    <line x1="-40" y1="15" x2="40" y2="15" stroke="#8f704f" stroke-width="1"/>
+    
+    <!-- Columns -->
+    <line x1="-15" y1="-30" x2="-15" y2="30" stroke="#8f704f" stroke-width="1"/>
+    <line x1="10" y1="-30" x2="10" y2="30" stroke="#8f704f" stroke-width="1"/>
+  </g>
+</svg>
